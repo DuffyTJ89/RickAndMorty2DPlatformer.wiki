@@ -1,0 +1,20 @@
+## 8/10/18 Monday
+
+### Done
+* Started the project and set up github.
+ 
+
+### To-Do
+* Research for similar style games to see how they are made
+* Get some basic assets into the project to begin work.
+* Get the main character basic moving and interacting with the environment  
+
+
+## 13/10/18
+
+### Done
+* Found a 2D mario game in the research. 
+* Basic assets for main character, ground and walls added.
+* Main character interacts with environment.
+
+### To-Do
