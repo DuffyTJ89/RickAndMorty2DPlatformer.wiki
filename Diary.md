@@ -9,6 +9,7 @@
 * Get some basic assets into the project to begin work.
 * Get the main character basic moving and interacting with the environment  
 
+
 -------------
 ## 13/10/18
 
@@ -16,5 +17,6 @@
 * Found a 2D mario game in the research. 
 * Basic assets for main character, ground and walls added.
 * Main character interacts with environment.
+* Main character moves left and right
 
 ### To-Do
