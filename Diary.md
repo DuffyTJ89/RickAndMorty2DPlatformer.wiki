@@ -18,5 +18,6 @@
 * Basic assets for main character, ground and walls added.
 * Main character interacts with environment.
 * Main character moves left and right
+* Main character can jump.
 
 ### To-Do
