@@ -1,4 +1,4 @@
-## 8/10/18 Monday
+## 8/10/18
 
 ### Done
 * Started the project and set up github.
