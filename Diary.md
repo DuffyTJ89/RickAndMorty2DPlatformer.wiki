@@ -21,3 +21,13 @@
 * Main character can jump.
 
 ### To-Do
+* Camera move
+* Player dies
+
+-------------
+## 16/10/18
+### Done
+* Camera has movement
+* Player dies and it restarts the game after death
+
+ ### To-Do
