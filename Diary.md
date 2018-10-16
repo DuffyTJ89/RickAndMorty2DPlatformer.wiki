@@ -29,5 +29,8 @@
 ### Done
 * Camera has movement
 * Player dies and it restarts the game after death
+* Enemy added with basic movement  
 
  ### To-Do
+
+* Player enemy interaction
