@@ -34,3 +34,12 @@
  ### To-Do
 
 * Player enemy interaction
+
+## 23/10/18
+### Done 
+* A basic timer counting down to an end game (restarts the level currently)
+* A score system based of the time left when you finish the level
+
+### To-Do
+* Have collectibles that increase the score when collected.
+* Player enemy interaction
