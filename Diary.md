@@ -43,3 +43,12 @@
 ### To-Do
 * Have collectibles that increase the score when collected.
 * Player enemy interaction
+
+## 29/10/18
+
+### Done 
+* Player enemy interaction, enemy dies
+* Have collectibles that increase the score when collected.
+
+###To-Do
+* fill out the first level and add an end to the level
