@@ -64,5 +64,6 @@
 * added level 2 and game moves to level 2 at the end of level 1
 * emailed customer
 
-![cusEmail](DevDiaryImg/NaqiEmail1.PNG)
+Email of customer interaction:
 
+![NaqiImage1](https://github.com/DuffyTJ89/RickAndMorty2DPlatformer/blob/master/Rick%26Morty/DevDiaryImg/NaqiEmail1.PNG)
