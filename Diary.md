@@ -35,6 +35,7 @@
 
 * Player enemy interaction
 
+-------------
 ## 23/10/18
 ### Done 
 * A basic timer counting down to an end game (restarts the level currently)
@@ -44,6 +45,7 @@
 * Have collectibles that increase the score when collected.
 * Player enemy interaction
 
+-------------
 ## 29/10/18
 
 ### Done 
@@ -54,6 +56,7 @@
 * fill out the first level and add an end to the level
 * Show current working version to customer and get feedback
 
+-------------
 ## 06/11/18
 
 ### Done 
