@@ -61,7 +61,8 @@
 
 ### Done 
 * added a main menu that loads the first level or quits the game
+* added level 2 and game moves to level 2 at the end of level 1
 
 ### To-Do
-* fill out the first level and add an end to the level
+
 * Show current working version to customer and get feedback
