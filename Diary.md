@@ -62,7 +62,7 @@
 ### Done 
 * added a main menu that loads the first level or quits the game
 * added level 2 and game moves to level 2 at the end of level 1
+* emailed customer
 
-### To-Do
+![cusEmail](DevDiaryImg/NaqiEmail1.PNG)
 
-* Show current working version to customer and get feedback
