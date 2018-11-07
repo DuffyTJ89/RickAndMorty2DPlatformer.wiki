@@ -67,3 +67,10 @@
 Email of customer interaction:
 
 ![NaqiImage1](https://github.com/DuffyTJ89/RickAndMorty2DPlatformer/blob/master/Rick%26Morty/DevDiaryImg/NaqiEmail1.PNG)
+
+-------------
+## 07/11/18
+
+Customer email response:
+
+![NaqiImage2](https://github.com/DuffyTJ89/RickAndMorty2DPlatformer/blob/master/Rick%26Morty/DevDiaryImg/NaqiEmail1Rsp.PNG)
