@@ -82,4 +82,5 @@ Customer email response:
 ### Done
 *added sound when player jumps
 
-### Run changes by customer to see if they ok them
+### To-Do
+*Run changes by customer to see if they ok them
