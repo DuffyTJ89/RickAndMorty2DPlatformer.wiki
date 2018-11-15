@@ -74,3 +74,12 @@ Email of customer interaction:
 Customer email response:
 
 ![NaqiImage2](https://github.com/DuffyTJ89/RickAndMorty2DPlatformer/blob/master/Rick%26Morty/DevDiaryImg/NaqiEmail1Rsp.PNG)
+
+-------------
+
+## 15/11/18
+
+### Done
+*added sound when player jumps
+
+### Run changes by customer to see if they ok them
