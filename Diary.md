@@ -80,7 +80,7 @@ Customer email response:
 ## 15/11/18
 
 ### Done
-*added sound when player jumps
+* added sound when player jumps
 
 ### To-Do
-*Run changes by customer to see if they ok them
+* Run changes by customer to see if they ok them
