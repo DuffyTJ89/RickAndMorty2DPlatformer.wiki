@@ -84,3 +84,10 @@ Customer email response:
 
 ### To-Do
 * Run changes by customer to see if they ok them
+
+-------------
+
+## 03/12/18
+
+* added high score system for device
+* added end game to last level
