@@ -96,3 +96,7 @@ Customer email response:
 
 ## 04/12/18
 
+Email to customer detailing the differences between the spec sheet and current project.
+
+![NaqiImage3](https://raw.githubusercontent.com/DuffyTJ89/RickAndMorty2DPlatformer/master/Rick%26Morty/DevDiaryImg/NaqiEmail2.PNG?token=AVaH03ftjvVk44TT4zkEtQ1154ZvG27vks5cD4MLwA%3D%3D)
+
