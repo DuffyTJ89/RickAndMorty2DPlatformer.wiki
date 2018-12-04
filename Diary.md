@@ -91,3 +91,8 @@ Customer email response:
 
 * added high score system for device
 * added end game to last level
+
+-------------
+
+## 04/12/18
+
