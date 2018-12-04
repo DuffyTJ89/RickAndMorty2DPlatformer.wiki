@@ -10,4 +10,4 @@ Diary tracks my work on the project
 
 Spec Sheet/ Project differences discusses the differences between the current working project and the spec sheet.
  
-
+Test Plan shows a set of test cases where I provide steps and outcomes of tests I have run on the game.
