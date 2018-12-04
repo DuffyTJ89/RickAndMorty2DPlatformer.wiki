@@ -1,6 +1,4 @@
-# Developer Diary
-
-## Super Mortio
+## Super Mortio. Mobile Apps 3, 4th Year project.
 
 ### Author - Thomas Duffy
 
